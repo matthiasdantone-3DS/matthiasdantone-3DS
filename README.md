@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="header.svg" alt="Matthias Dantone, studente di informatica (3DS) all'Istituto Tecnico Buonarroti di Trento. Costruisco app web complete, da un'idea al sito online." width="100%">
+  <img src="boarding-pass.svg" alt="Carta d'imbarco simbolica di Matthias Dantone: studente di informatica (3DS) al Buonarroti di Trento, da Trento a GitHub, 6 app web online." width="100%">
 </p>
 
 Sono **Matthias Dantone**, studente di informatica (classe 3DS) all'Istituto Tecnico Buonarroti di Trento. Parto da un'idea e costruisco app web complete: interfaccia, logica e pubblicazione online.

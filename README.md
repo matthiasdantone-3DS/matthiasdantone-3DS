@@ -6,7 +6,7 @@ Sono **Matthias Dantone**, studente di informatica (classe 3DS) all'Istituto Tec
 *I build complete web apps, from idea to launch.*
 
 <p align="center">
-  <img src="facts.svg" alt="6 app web online, 6 repository pubbliche, classe 3DS informatica al Buonarroti di Trento" width="100%">
+  <img src="facts.svg" alt="6 app web online, 6 progetti pubblici, classe 3DS informatica al Buonarroti di Trento" width="100%">
 </p>
 
 ## Progetti in primo piano
